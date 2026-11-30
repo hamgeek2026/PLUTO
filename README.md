@@ -14,7 +14,7 @@ Designed for radio enthusiasts, engineers, researchers, and developers, the plat
 
 ## Product Overview
 
-![HamGeek PLUTO+ Product](images/(https://www.comseek.com/image/ebayimages/data/202312/70208/1703121271-12.jpg))
+![HamGeek PLUTO+ Product Overview](images/pluto-plus-product-overview.jpg)
 
 The HamGeek PLUTO+ family provides a flexible hardware platform with two transmit channels and two receive channels.
 
@@ -133,9 +133,17 @@ Please refer to the official product page for current configuration and availabi
 
 ### Product Appearance
 
-![PLUTO+ Front View](images/(https://www.comseek.com/image/ebayimages/data/202312/70208/1703121269-9.jpg))
+![PLUTO+ Angled Front View](images/pluto-plus-angled-front-view.jpg)
 
-![PLUTO+ Back View](images/(https://www.comseek.com/image/ebayimages/data/202312/70208/1703121270-10.jpg))
+![PLUTO+ SMA Connectors](images/pluto-plus-sma-connectors-view.jpg)
+
+![PLUTO+ Front Angle](images/pluto-plus-front-angle-view.jpg)
+
+![PLUTO+ Rear Ports](images/pluto-plus-rear-ports-view.jpg)
+
+![PLUTO+ Interface Details](images/pluto-plus-interface-details.jpg)
+
+![PLUTO+ Top View](images/pluto-plus-top-view.jpg)
 
 ### PCB and Hardware Details
 
