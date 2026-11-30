@@ -135,7 +135,7 @@ Please refer to the official product page for current configuration and availabi
 
 ![PLUTO+ Front View](images/(https://www.comseek.com/image/ebayimages/data/202312/70208/1703121269-9.jpg))
 
-![PLUTO+ Back View](images/[04-pluto-back.jpg](https://www.comseek.com/image/ebayimages/data/202312/70208/1703121270-10.jpg))
+![PLUTO+ Back View](images/(https://www.comseek.com/image/ebayimages/data/202312/70208/1703121270-10.jpg))
 
 ### PCB and Hardware Details
 
