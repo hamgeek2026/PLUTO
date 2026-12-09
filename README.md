@@ -139,7 +139,7 @@ Please refer to the official product page for current configuration and availabi
 
 ![PLUTO+ Front Angle](images/pluto-plus-angled-front-view.jpg.jpg)
 
-![PLUTO+ Interface Details](images/pluto-plus-angled-front-view.jpg.jpg)
+![PLUTO+ Interface Details](images/02-pluto-interfaces.jpg.jpg)
 
 
 
@@ -149,7 +149,8 @@ Please refer to the official product page for current configuration and availabi
 
 ### Software Interface
 
-![Software Interface](images/02-pluto-interfaces.jpg.jpg)
+
+
 
 ## Documentation
 
