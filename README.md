@@ -1,4 +1,4 @@
-<img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/b478ba7c-9c4f-460f-b727-72fdb353fb77" /># HamGeek PLUTO+ / PLUTO Pro+
+<img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/36f01d8a-65f0-4d85-94a7-4f976a635d13" /><img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/b478ba7c-9c4f-460f-b727-72fdb353fb77" /># HamGeek PLUTO+ / PLUTO Pro+
 
 **A 2TX / 2RX Software-Defined Radio Hardware Platform**
 
@@ -133,7 +133,7 @@ Please refer to the official product page for current configuration and availabi
 
 ### Product Appearance
 
-![PLUTO+ Angled Front View](images/pluto-plus-angled-front-view.jpg)
+![PLUTO+ Angled Front View](images/01-pluto-product.jpg.jpg)
 
 ![PLUTO+ SMA Connectors](images/pluto-plus-sma-connectors-view.jpg)
 
