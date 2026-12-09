@@ -139,11 +139,9 @@ Please refer to the official product page for current configuration and availabi
 
 ![PLUTO+ Front Angle](images/pluto-plus-angle-front-view.jpg)
 
-![PLUTO+ Rear Ports](images/pluto-plus-rear-ports-view.jpg)
 
 ![PLUTO+ Interface Details](images/pluto-plus-angled-front-view.jpg.jpg)
 
-![PLUTO+ Top View](images/pluto-plus-top-view.jpg)
 
 (images/05-pluto-pcb.jpg)
 
