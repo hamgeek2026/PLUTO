@@ -135,15 +135,13 @@ Please refer to the official product page for current configuration and availabi
 
 ![PLUTO+ Angled Front View](images/01-pluto-product.jpg.jpg)
 
-![PLUTO+ SMA Connectors](images/pluto-plus-sma-connectors-view,jpg.jpg)
+![PLUTO+ SMA Connectors](images/pluto-plus-sma-connectors-view.jpg.jpg)
 
-![PLUTO+ Front Angle](images/pluto-plus-angle-front-view.jpg)
-
+![PLUTO+ Front Angle](images/pluto-plus-angled-front-view.jpg.jpg)
 
 ![PLUTO+ Interface Details](images/pluto-plus-angled-front-view.jpg.jpg)
 
 
-(images/05-pluto-pcb.jpg)
 
 ### PCB and Hardware Details
 
@@ -151,7 +149,7 @@ Please refer to the official product page for current configuration and availabi
 
 ### Software Interface
 
-![Software Interface](images/06-pluto-software.jpg)
+![Software Interface](images/02-pluto-interfaces.jpg.jpg)
 
 ## Documentation
 
